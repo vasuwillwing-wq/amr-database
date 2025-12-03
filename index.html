@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMR Genomic Database</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h2>AMR GENOMIC DATABASE</h2>
+
+    <!-- Gene Search -->
+    <input type="text" id="geneSearchBox" placeholder="Search Gene (e.g., gyrA)">
+    <button id="geneSearchBtn" onclick="searchGeneData()">Search Gene</button>
+
+    <h3 id="dataTableHeader">Gene Results</h3>
+    <table id="dataTable" class="gene-table">
+        <thead></thead>
+        <tbody></tbody>
+    </table>
+
+    <!-- CARD Search -->
+    <input type="text" id="cardSearchBox" placeholder="Search CARD (e.g., gyrA)">
+    <button id="cardSearchBtn" onclick="searchCardData()">Search CARD</button>
+
+    <h3 id="cardTableHeader">CARD Results</h3>
+    <table id="cardTable" class="card-table">
+        <thead></thead>
+        <tbody></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
